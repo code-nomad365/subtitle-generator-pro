@@ -1,0 +1,12 @@
+# 字幕生成器 Pro - 依賴套件
+
+# Whisper 語音辨識
+openai-whisper>=20231117
+
+# Gemini API（翻譯功能）
+google-genai>=0.2.0
+
+# 其他依賴（通常會自動安裝）
+# torch
+# numpy
+# ffmpeg-python
